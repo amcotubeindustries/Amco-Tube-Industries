@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amcotubeindustries.github.io/Amco-Tube-Industries/sitemap.xml
