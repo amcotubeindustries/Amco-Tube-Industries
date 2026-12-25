@@ -64,8 +64,9 @@ a {
   color: white;
   width: 43px;
   height: 43px;
-  display: grid;
-  place-items: center;
+  display: flex;             /* grid ki jagah flex lagayein */
+  align-items: center;       /* vertically center karega */
+  justify-content: center;   /* horizontally center karega */
   font-size: 24px;
   font-weight: 800;
 }
